@@ -1,2 +1,3 @@
-# progressive-overload-python
-Python library for calculating progressive overload
+# Progressive overload
+
+Python library for calculating [progressive overload](https://github.com/tlsquared/progressive-overload).
