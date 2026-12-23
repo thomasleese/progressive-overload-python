@@ -1,6 +1,6 @@
 import itertools
-import operator
 import math
+import operator
 
 
 def apply_remainder(values, order, remainder, step, operator):
