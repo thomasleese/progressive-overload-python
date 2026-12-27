@@ -1,0 +1,16 @@
+name: Lint
+
+on: [pull_request]
+
+jobs:
+  python:
+    name: Python
+    runs-on: ubuntu-latest
+    steps:
+      - uses: tlsquared/github-actions/lint-python@main
+
+  terraform:
+    name: Terraform
+    runs-on: ubuntu-latest
+    steps:
+      - uses: tlsquared/github-actions/lint-terraform@main
