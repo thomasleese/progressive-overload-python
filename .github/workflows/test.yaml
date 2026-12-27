@@ -8,5 +8,3 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: tlsquared/github-actions/test-python@main
-        with:
-          command: pytest --cov
