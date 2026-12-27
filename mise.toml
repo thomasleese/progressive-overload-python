@@ -1,0 +1,15 @@
+[tools]
+python = "3.14"
+uv = "0.11"
+
+[tasks.lint]
+depends = ["python:lint"]
+
+[tasks.test]
+depends = ["python:test"]
+
+[tasks."python:lint"]
+run = "uv run ruff check --fix"
+
+[tasks."python:test"]
+run = "uv run pytest"
