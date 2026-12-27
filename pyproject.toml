@@ -1,6 +1,6 @@
 [project]
 name = "progressive-overload"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python library for calculating progressive overload"
 readme = "README.md"
 authors = [
